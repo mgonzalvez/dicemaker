@@ -66,6 +66,8 @@ canonical tokens (`--ink`, `--panel-border`, `--accent`, `--accent-solid`,
 - Responsive breakpoints align with the base: the dice stylesheet's
   full-width settings panel and build-sheet placement kick in at 1280px,
   matching the base's two-column switch for `.designer-grid`/`.sheet-grid`.
+- No eyebrow kickers: panel titles are plain `<h2>`s (family pattern;
+  swept 2026-12-11b, `styles.css`/`tokenmaker-base.css` at `?v=20261211b`).
 
 ## Checks
 

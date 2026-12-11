@@ -97,7 +97,7 @@ main > .workspace {
   text-wrap: balance;
 }
 
-.hero p:not(.eyebrow) {
+.hero p {
   max-width: 690px;
   margin: 0;
   color: var(--text-secondary);
